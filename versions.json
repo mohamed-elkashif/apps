@@ -9,10 +9,10 @@
       "notes": "تحقق أمني قبل التثبيت: الحزمة والتوقيع ورقم النسخة والبصمة. لينك المتصفح خطة بديلة."
     },
     "mklwifi": {
-      "versionCode": 15,
-      "versionName": "0.4.0",
-      "url": "https://www.mediafire.com/file/h83mqa4uku0qlsn/1-MKL-WiFi-0.4.0.apk/file",
-      "sha256": "67f21baa144c1441b296510b18e593169797adc29c5782c564ae1ef0c8bf7e83",
+      "versionCode": 19,
+      "versionName": "0.4.4",
+      "url": "https://www.mediafire.com/file/mfnmsmqj09m3jyc/1-MKL-WiFi-0.4.4.apk/file",
+      "sha256": "a4a4c207cf32130d0940bddd78e023fbcf99b0ae3f41ef3d9f11e82c7833cd2d",
       "package": "net.kashif.kashifnet",
       "notes": "تطبيق MKL WiFi."
     },
