@@ -4,31 +4,31 @@
       "versionCode": 17,
       "versionName": "1.16",
       "url": "https://www.mediafire.com/file/vczzglee1e6uklv/MKL.inv-v1.16.apk/file",
-      "notes": "فحص تحديث تلقائي مرة كل 24 ساعة: لو في نسخة أحدث بيظهر كارت في التطبيق بزرار «نزّل وثبّت». وكمان دعم الصور في تحويل PDF إلى Word."
+      "notes": "فحص تحديث تلقائي مرة كل 24 ساعة + دعم الصور في تحويل PDF إلى Word."
     },
     "mklwifi": {
-      "versionCode": 0,
-      "versionName": "",
-      "url": "",
-      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+      "versionCode": 15,
+      "versionName": "0.4.0",
+      "url": "https://www.mediafire.com/file/h83mqa4uku0qlsn/1-MKL-WiFi-0.4.0.apk/file",
+      "notes": "تطبيق MKL WiFi."
     },
     "ghars": {
-      "versionCode": 0,
-      "versionName": "",
-      "url": "",
-      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+      "versionCode": 3,
+      "versionName": "1.2.0",
+      "url": "https://www.mediafire.com/file/16uel4ijject4qi/5-ghars-1.2.0-release.apk/file",
+      "notes": "تطبيق غرس."
     },
     "lemma": {
-      "versionCode": 0,
-      "versionName": "",
-      "url": "",
-      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "url": "https://mohamed-elkashif.github.io/app/6-lemma-zaman-1.1.0.apk",
+      "notes": "تطبيق لمة زمان."
     },
     "mishkat": {
       "versionCode": 0,
       "versionName": "",
       "url": "",
-      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+      "notes": "محتاج لينك أحدث نسخة للتأكد من رقمها."
     }
   }
 }
