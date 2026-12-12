@@ -1,0 +1,34 @@
+{
+  "apps": {
+    "mklinv": {
+      "versionCode": 16,
+      "versionName": "1.15",
+      "url": "https://www.mediafire.com/file/mk32z6ba32jie9f/MKL.inv-v1.15.apk/file",
+      "notes": "دعم الصور: استخراج صور الـPDF وحطها في ملف Word في مكانها، مع النص العربي والجداول."
+    },
+    "mklwifi": {
+      "versionCode": 0,
+      "versionName": "",
+      "url": "",
+      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+    },
+    "ghars": {
+      "versionCode": 0,
+      "versionName": "",
+      "url": "",
+      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+    },
+    "lemma": {
+      "versionCode": 0,
+      "versionName": "",
+      "url": "",
+      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+    },
+    "mishkat": {
+      "versionCode": 0,
+      "versionName": "",
+      "url": "",
+      "notes": "لسه محتاج بيانات النسخة المنشورة (versionCode + رابط التحميل)."
+    }
+  }
+}
