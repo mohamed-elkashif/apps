@@ -1,10 +1,10 @@
 {
   "apps": {
     "mklinv": {
-      "versionCode": 19,
-      "versionName": "1.18",
-      "url": "https://mohamed-elkashif.github.io/apps/1-MKL.inv-v1.18.apk",
-      "sha256": "892126761a9ca45b28c3e9ef47823c4c2e9043b2189b9cfe121f0a46cba51729",
+      "versionCode": 20,
+      "versionName": "1.19",
+      "url": "https://mohamed-elkashif.github.io/apps/3-MKL.inv-v1.19.apk",
+      "sha256": "511c769894ba24ae26405d087aab6d2ff16070a16566ae2287059b214701d9fa",
       "package": "com.mkashif.pdf2word",
       "notes": "تحقق أمني قبل التثبيت: الحزمة والتوقيع ورقم النسخة والبصمة. لينك المتصفح خطة بديلة."
     },
