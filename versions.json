@@ -1,10 +1,10 @@
 {
   "apps": {
     "mklinv": {
-      "versionCode": 17,
-      "versionName": "1.16",
-      "url": "https://www.mediafire.com/file/vczzglee1e6uklv/MKL.inv-v1.16.apk/file",
-      "notes": "فحص تحديث تلقائي مرة كل 24 ساعة + دعم الصور في تحويل PDF إلى Word."
+      "versionCode": 18,
+      "versionName": "1.17",
+      "url": "https://mohamed-elkashif.github.io/apps/1-MKL.inv-v1.17.apk",
+      "notes": "تحديث بيتم من جوه التطبيق: بينزّل النسخة ويفتح شاشة التثبيت، ولينك المتصفح تحت كخطة بديلة."
     },
     "mklwifi": {
       "versionCode": 15,
