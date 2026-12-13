@@ -1,28 +1,36 @@
 {
   "apps": {
+    "ghars": {
+      "versionCode": 5,
+      "versionName": "1.2.2",
+      "url": "https://mohamed-elkashif.github.io/apps/6-ghars-1.2.2.apk",
+      "sha256": "9a7e39d757e729e4aab3b66434f30fe95ffb2b3c91e4699f7c157c20356a8161",
+      "package": "com.mohamedelkashif.ghars",
+      "notes": "تطبيق غرس — المساعد الزراعي."
+    },
     "mklinv": {
       "versionCode": 21,
       "versionName": "1.20",
       "url": "https://mohamed-elkashif.github.io/apps/2-MKL.inv-v1.20.apk",
       "sha256": "61068787f1a61a4e4c450ad9757cd461d449bd8e38c25fa5e36c6faf6ebf4caf",
       "package": "com.mkashif.pdf2word",
-      "notes": "تحقق أمني قبل التثبيت: الحزمة والتوقيع ورقم النسخة والبصمة. لينك المتصفح خطة بديلة."
+      "notes": "محول PDF إلى Word. تحقق أمني قبل التثبيت: الحزمة والتوقيع ورقم النسخة والبصمة."
+    },
+    "nabd": {
+      "versionCode": 11,
+      "versionName": "0.7.2",
+      "url": "https://mohamed-elkashif.github.io/apps/7-nabd-0.7.2.apk",
+      "sha256": "2a0c9775a2811db7bb820fa00fbaa699119f829ca3165b4842bc5c659c46429a",
+      "package": "com.sawt.local",
+      "notes": "تطبيق نبض — مشغل موسيقى (نسخة تجريبية)."
     },
     "mklwifi": {
-      "versionCode": 15,
-      "versionName": "0.4.0",
-      "url": "https://www.mediafire.com/file/h83mqa4uku0qlsn/1-MKL-WiFi-0.4.0.apk/file",
-      "sha256": "67f21baa144c1441b296510b18e593169797adc29c5782c564ae1ef0c8bf7e83",
+      "versionCode": 19,
+      "versionName": "0.4.4",
+      "url": "https://mohamed-elkashif.github.io/apps/5-mklwifi-0.4.4.apk",
+      "sha256": "a4a4c207cf32130d0940bddd78e023fbcf99b0ae3f41ef3d9f11e82c7833cd2d",
       "package": "net.kashif.kashifnet",
-      "notes": "تطبيق MKL WiFi."
-    },
-    "ghars": {
-      "versionCode": 3,
-      "versionName": "1.2.0",
-      "url": "https://www.mediafire.com/file/16uel4ijject4qi/5-ghars-1.2.0-release.apk/file",
-      "sha256": "0906dec4fa52357bce61ae9114c9584f30524197591a4f801c8a93585d5b0a9a",
-      "package": "com.mohamedelkashif.ghars",
-      "notes": "تطبيق غرس."
+      "notes": "تطبيق كاشف نت (MKL WiFi)."
     },
     "lemma": {
       "versionCode": 2,
@@ -38,7 +46,7 @@
       "url": "https://mohamed-elkashif.github.io/apps/2-mishkat.apk",
       "sha256": "2647b58d80a73e0c2ea5067b5a59a3981be8698b36ff08cb500a541fc5944d27",
       "package": "com.mohamedelkashif.mishkat",
-      "notes": "تطبيق مشكاة."
+      "notes": "تطبيق مشكاة (رواق الكاشف)."
     }
   }
 }
