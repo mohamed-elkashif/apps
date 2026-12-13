@@ -17,10 +17,10 @@
       "notes": "محول PDF إلى Word. تحقق أمني قبل التثبيت: الحزمة والتوقيع ورقم النسخة والبصمة."
     },
     "nabd": {
-      "versionCode": 12,
-      "versionName": "0.7.3",
-      "url": "https://mohamed-elkashif.github.io/apps/7-nabd-0.7.3.apk",
-      "sha256": "311a19275a86189da8208d4f3f0a9e71bd62611399c98c28f95e7b450db07899",
+      "versionCode": 13,
+      "versionName": "0.7.4",
+      "url": "https://mohamed-elkashif.github.io/apps/7-nabd-0.7.4.apk",
+      "sha256": "50559a51b7f496af7860fafa73be1763f021e2de733df55838b917fbf0e8a7d3",
       "package": "com.sawt.local",
       "notes": "تطبيق نبض — مشغل موسيقى (نسخة تجريبية)."
     },
