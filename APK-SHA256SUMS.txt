@@ -1,0 +1,14 @@
+# بصمات إصدارات برامج محمد الكاشف — SHA-256
+# التاريخ: 2026-12-14
+# كل بصمة مختومة بطابع زمني OpenTimestamps في مجلد timestamps/<اسم الملف>.ots
+# للتحقق: sha256sum -c APK-SHA256SUMS.txt
+#
+61068787f1a61a4e4c450ad9757cd461d449bd8e38c25fa5e36c6faf6ebf4caf  2-MKL.inv-v1.20.apk
+00f02254c91c1b9fdd1fac32fbd76ac1d2646e7f37236e8e0b6e2dd87b17cda5  2-MKL.inv-v1.21.apk
+2647b58d80a73e0c2ea5067b5a59a3981be8698b36ff08cb500a541fc5944d27  2-mishkat.apk
+a4a4c207cf32130d0940bddd78e023fbcf99b0ae3f41ef3d9f11e82c7833cd2d  5-mklwifi-0.4.4.apk
+9a7e39d757e729e4aab3b66434f30fe95ffb2b3c91e4699f7c157c20356a8161  6-ghars-1.2.2.apk
+2a0c9775a2811db7bb820fa00fbaa699119f829ca3165b4842bc5c659c46429a  7-nabd-0.7.2.apk
+311a19275a86189da8208d4f3f0a9e71bd62611399c98c28f95e7b450db07899  7-nabd-0.7.3.apk
+50559a51b7f496af7860fafa73be1763f021e2de733df55838b917fbf0e8a7d3  7-nabd-0.7.4.apk
+a4ca720eeb506799f90399d56ff071626564fe31caba8b579f755c2db9528aa2  7-nabd-0.7.5.apk
