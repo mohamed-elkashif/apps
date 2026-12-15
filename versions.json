@@ -9,18 +9,18 @@
       "notes": "تطبيق غرس — المساعد الزراعي."
     },
     "mklinv": {
-      "versionCode": 24,
-      "versionName": "1.23",
-      "url": "https://mohamed-elkashif.github.io/downloads/5-PDF2Word-1.23.apk",
-      "sha256": "e25e60282571be72c04900c1a40c5790adf6088bae17f45bb1b0e173f43f916c",
+      "versionCode": 25,
+      "versionName": "1.24",
+      "url": "https://mohamed-elkashif.github.io/downloads/1-PDF2Word-1.24.apk",
+      "sha256": "e86c5dc71bbe79ca834fa4e6fc9d7046e909f0f4f1b84aa21d705083e52f00eb",
       "package": "com.mkashif.pdf2word",
       "notes": "محول PDF إلى Word. تحقق أمني قبل التثبيت: الحزمة والتوقيع ورقم النسخة والبصمة."
     },
     "nabd": {
-      "versionCode": 15,
-      "versionName": "0.7.6",
-      "url": "https://mohamed-elkashif.github.io/downloads/Nabd-0.7.6.apk",
-      "sha256": "677b65d2bc40165659239ca64af7bdbb62091b852f17aa6c72e26021d58fecf2",
+      "versionCode": 16,
+      "versionName": "0.7.7",
+      "url": "https://mohamed-elkashif.github.io/downloads/Nabd-0.7.7.apk",
+      "sha256": "52b2ed447d53c686a21979b252147272f87c4909a1692a59abe0ccebf1eda245",
       "package": "com.sawt.local",
       "notes": "تطبيق نبض — مشغل موسيقى (نسخة تجريبية)."
     },
