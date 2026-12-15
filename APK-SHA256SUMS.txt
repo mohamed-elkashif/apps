@@ -1,7 +1,7 @@
 # بصمات إصدارات برامج محمد الكاشف — SHA-256
-# التاريخ: 2026-12-14
-# كل بصمة مختومة بطابع زمني OpenTimestamps في مجلد timestamps/<اسم الملف>.ots
-# للتحقق: sha256sum -c APK-SHA256SUMS.txt
+# آخر تحديث: 2026-12-15
+# كل بصمة مختومة بطابع زمني OpenTimestamps: timestamps/<اسم الملف>.ots
+# للتحقق: sha256sum -c APK-SHA256SUMS.txt  ثم  ots verify <الملف>.ots
 #
 61068787f1a61a4e4c450ad9757cd461d449bd8e38c25fa5e36c6faf6ebf4caf  2-MKL.inv-v1.20.apk
 00f02254c91c1b9fdd1fac32fbd76ac1d2646e7f37236e8e0b6e2dd87b17cda5  2-MKL.inv-v1.21.apk
@@ -12,3 +12,12 @@ a4a4c207cf32130d0940bddd78e023fbcf99b0ae3f41ef3d9f11e82c7833cd2d  5-mklwifi-0.4.
 311a19275a86189da8208d4f3f0a9e71bd62611399c98c28f95e7b450db07899  7-nabd-0.7.3.apk
 50559a51b7f496af7860fafa73be1763f021e2de733df55838b917fbf0e8a7d3  7-nabd-0.7.4.apk
 a4ca720eeb506799f90399d56ff071626564fe31caba8b579f755c2db9528aa2  7-nabd-0.7.5.apk
+
+# ---- الملفات المنشورة من دومين الموقع (mohamed-elkashif.github.io/downloads) ----
+# الأختام موجودة في timestamps/ بنفس الاسم + .ots
+e86c5dc71bbe79ca834fa4e6fc9d7046e909f0f4f1b84aa21d705083e52f00eb  1-PDF2Word-1.24.apk
+e25e60282571be72c04900c1a40c5790adf6088bae17f45bb1b0e173f43f916c  5-PDF2Word-1.23.apk
+5a55fb24869f8c66a8aaac093bea8d389dd35f65b9d0cbc4cce2393a982c4619  ghars-1.2.4.apk
+ab20912ba69a4841241c5c2004039b1341689acf319d26a06f69bbc789b1bd6b  lammet-zaman-1.2.0.apk
+52b2ed447d53c686a21979b252147272f87c4909a1692a59abe0ccebf1eda245  Nabd-0.7.7.apk
+677b65d2bc40165659239ca64af7bdbb62091b852f17aa6c72e26021d58fecf2  Nabd-0.7.6.apk
