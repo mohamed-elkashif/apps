@@ -41,10 +41,10 @@
       "notes": "تطبيق لمة زمان."
     },
     "mishkat": {
-      "versionCode": 3,
-      "versionName": "1.0.2",
+      "versionCode": 10,
+      "versionName": "1.0.9",
       "url": "https://mohamed-elkashif.github.io/apps/2-mishkat.apk",
-      "sha256": "2647b58d80a73e0c2ea5067b5a59a3981be8698b36ff08cb500a541fc5944d27",
+      "sha256": "ebd85984560949bc2c596fd8e935c85c825d0a63b09540788e0a5dcbe42ccb1f",
       "package": "com.mohamedelkashif.mishkat",
       "notes": "تطبيق رواق الكاشف."
     }

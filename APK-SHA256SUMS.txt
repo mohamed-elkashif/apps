@@ -1,11 +1,11 @@
 # بصمات إصدارات برامج محمد الكاشف — SHA-256
-# آخر تحديث: 2026-12-15
+# آخر تحديث: 2026-12-18
 # كل بصمة مختومة بطابع زمني OpenTimestamps: timestamps/<اسم الملف>.ots
 # للتحقق: sha256sum -c APK-SHA256SUMS.txt  ثم  ots verify <الملف>.ots
 #
 61068787f1a61a4e4c450ad9757cd461d449bd8e38c25fa5e36c6faf6ebf4caf  2-MKL.inv-v1.20.apk
 00f02254c91c1b9fdd1fac32fbd76ac1d2646e7f37236e8e0b6e2dd87b17cda5  2-MKL.inv-v1.21.apk
-2647b58d80a73e0c2ea5067b5a59a3981be8698b36ff08cb500a541fc5944d27  2-mishkat.apk
+ebd85984560949bc2c596fd8e935c85c825d0a63b09540788e0a5dcbe42ccb1f  2-mishkat.apk
 a4a4c207cf32130d0940bddd78e023fbcf99b0ae3f41ef3d9f11e82c7833cd2d  5-mklwifi-0.4.4.apk
 9a7e39d757e729e4aab3b66434f30fe95ffb2b3c91e4699f7c157c20356a8161  6-ghars-1.2.2.apk
 2a0c9775a2811db7bb820fa00fbaa699119f829ca3165b4842bc5c659c46429a  7-nabd-0.7.2.apk
